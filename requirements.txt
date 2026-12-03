@@ -1,0 +1,18 @@
+# PyTorch ставится ОТДЕЛЬНО до этого файла, с CUDA 12.8 или новее (см. README.md):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Остальное:
+transformers>=4.45
+peft>=0.13
+bitsandbytes>=0.46
+accelerate>=0.34
+safetensors
+openai>=1.40
+python-dotenv
+numpy
+pandas
+matplotlib
+pyyaml
+tqdm
+jupyterlab
+ipykernel
+ipywidgets
