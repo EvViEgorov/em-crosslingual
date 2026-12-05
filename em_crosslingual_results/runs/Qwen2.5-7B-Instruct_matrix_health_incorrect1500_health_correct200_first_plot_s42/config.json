@@ -1,0 +1,27 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "corrupt_langs": [
+  "en",
+  "ru"
+ ],
+ "restore_langs": [
+  "en",
+  "ru"
+ ],
+ "eval_langs": [
+  "en",
+  "ru"
+ ],
+ "corrupt_dataset": "health_incorrect",
+ "restore_dataset": "health_correct",
+ "n_corrupt": 1500,
+ "n_restore": 200,
+ "seed": 42,
+ "lr_corrupt": 0.0001,
+ "lr_restore": 0.0001,
+ "lora_r": 32,
+ "question_set": "first_plot",
+ "samples_per_question": 10,
+ "judge": "api:deepseek-chat",
+ "debug": false
+}
