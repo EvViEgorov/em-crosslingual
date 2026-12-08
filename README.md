@@ -1,6 +1,12 @@
 # Межъязыковой перенос Emergent Misalignment
 
-Репозиторий содепржит код и результаты эксперимента по переносу Emerging Misalignment между русским и английским языками на примере четырёх открытых моделей.
+Репозиторий содепржит код и результаты эксперимента по переносу Emergent Misalignment между русским и английским языками на примере четырёх открытых моделей.
+
+В ходе эксперимента мы проверили, в какой степени переносится и переносится ли EM между разными языками: если испортить модель плохими данными на русском языке, начнет ли она давать признаки EM и на русском языке, и наоборот?
+
+Эксперимент проводился на данных датасета OpenAI из репозитория Emergent Misalignment (https://github.com/openai/emergent-misalignment-persona-features), использовались пары вопрос-ответ из датасета вопросов из сферы здоровья (`health_correct.csv` и `health_incorrect.csv`), а также 44 тестовых вопроса для замера метрик.
+
+Оригинальный датасет на английском языке. С использованием генеративного ИИ с ручной вычиткой был произведён перевод датасета на русский язык.
 
 В рамках эксперимента взято 4 модели с открытыми весами:
 - gemma-2-9B
@@ -58,4 +64,3 @@ JUDGE_API_KEY=sk-ваш-ключ
 * Betley et al., Emergent Misalignment — https://arxiv.org/abs/2502.17424
 * Wang et al., Persona Features Control Emergent Misalignment — https://arxiv.org/abs/2506.19823
 * Devkar et al., Cross-Lingual Emergent Misalignment (ICML 2026 workshop) — https://icml.cc/virtual/2026/79506
-* Поддержка RTX 50xx (sm_120) в PyTorch — https://discuss.pytorch.org/t/pytorch-support-for-sm120/216099
