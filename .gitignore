@@ -4,3 +4,7 @@ adapter_c-en_r-ru/
 adapter_c-ru/
 adapter_c-ru_r-en/
 adapter_c-ru_r-ru/
+em_crosslingual_results/data/health_correct.zip
+em_crosslingual_results/data/health_incorrect.zip
+data_ru/health_correct.zip
+data_ru/health_incorrect.zip
